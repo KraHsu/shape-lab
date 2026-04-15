@@ -1,8 +1,8 @@
-# nn-rs
+# shape-lab
 
 [简体中文](./README_CN.md) | [English](./README.md)
 
-`nn-rs` 是一个用 Rust 写的轻量实验项目：先生成圆形、矩形、三角形图像数据集，再用手写 CNN 进行训练，并通过 Rerun 观察数据与训练过程。**灵感来源** [Neural Network in C that Recognizes Shapes](https://youtu.be/fST6s4aOxuE?si=bMtj9YeX4khFOdw-)
+`shape-lab` 是一个用 Rust 写的轻量实验项目：先生成圆形、矩形、三角形图像数据集，再用手写 CNN 进行训练，并通过 Rerun 观察数据与训练过程。**灵感来源** [Neural Network in C that Recognizes Shapes](https://youtu.be/fST6s4aOxuE?si=bMtj9YeX4khFOdw-)
 
 ## 项目结构
 

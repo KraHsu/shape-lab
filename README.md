@@ -1,8 +1,8 @@
-# nn-rs
+# shape-lab
 
 [简体中文](./README_CN.md) | [English](./README.md)
 
-`nn-rs` is a lightweight experimental project written in Rust: it first generates image datasets of circles, rectangles, and triangles, then trains a handwritten CNN, and visualizes the data and training process using Rerun. **Inspired** by [Neural Network in C that Recognizes Shapes](https://youtu.be/fST6s4aOxuE?si=bMtj9YeX4khFOdw-)
+`shape-lab` is a lightweight experimental project written in Rust: it first generates image datasets of circles, rectangles, and triangles, then trains a handwritten CNN, and visualizes the data and training process using Rerun. **Inspired** by [Neural Network in C that Recognizes Shapes](https://youtu.be/fST6s4aOxuE?si=bMtj9YeX4khFOdw-)
 
 ## Project Structure
 

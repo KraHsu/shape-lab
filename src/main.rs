@@ -1,9 +1,9 @@
 use clap::{Args, Parser, Subcommand};
-use nn_rs::app::{self, AppConfig, RunConfig, RunMode};
+use shape_lab::app::{self, AppConfig, RunConfig, RunMode};
 
 #[derive(Parser, Debug)]
 #[command(
-    name = "nn-rs",
+    name = "shape-lab",
     version,
     about = "Generate shape datasets, train a small CNN, and inspect results in Rerun."
 )]
