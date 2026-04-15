@@ -3,7 +3,7 @@ use super::color::Color;
 #[derive(Clone, Copy, Debug, Default)]
 pub struct Sample {
     pub color: Color,
-    pub coverage: f32, // 0..=1
+    pub coverage: f32,
 }
 
 impl Sample {

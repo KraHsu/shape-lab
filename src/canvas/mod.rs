@@ -9,7 +9,7 @@ use shape::Shape;
 pub struct Canvas {
     width: u32,
     height: u32,
-    pixels: Vec<u8>, // RGBA
+    pixels: Vec<u8>,
 }
 
 impl Canvas {
@@ -112,6 +112,7 @@ impl Canvas {
                     sum += shape.coverage(sx, sy).clamp(0.0, 1.0);
                 }
 
+                // 4 个子采样点的平均覆盖率可以让边缘更平滑。
                 let coverage = sum / subsamples.len() as f32;
                 if coverage > 0.0 {
                     self.blend_pixel(x, y, Sample { color, coverage });

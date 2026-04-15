@@ -4403,7 +4403,6 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "32e90c2accc4b07a8456ea0debdc2e7587bdd890680d71173a15d4ae604f6eef"
 dependencies = [
  "log",
- "regex",
 ]
 
 [[package]]
@@ -7056,9 +7055,7 @@ version = "0.1.0"
 dependencies = [
  "anyhow",
  "burn",
- "env_logger",
- "itertools 0.14.0",
- "log",
+ "clap",
  "rand 0.10.1",
  "rerun",
  "tokio",
